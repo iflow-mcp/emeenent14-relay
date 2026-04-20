@@ -1,8 +1,10 @@
 {
-  "name": "relay",
-  "private": true,
+  "name": "@iflow-mcp/emeenent14-relay",
   "version": "0.1.5",
   "type": "module",
+  "bin": {
+    "iflow-mcp-emeenent14-relay": "dist/gateway.js"
+  },
   "scripts": {
     "dev": "vite",
     "build": "npm run build:gateway && tsc && vite build",

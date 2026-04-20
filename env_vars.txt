@@ -1,0 +1,1 @@
+RELAY_CONFIG_PATH=/app/auto-mcp-upload/data/28654/relay.json
